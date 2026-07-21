@@ -2,3 +2,9 @@
 version = 1
 firmware = ".pio/build/esp32dev/firmware.bin"
 elf = ".pio/build/esp32dev/firmware.elf"
+
+# Redirige el puerto 9080 de la computadora
+# hacia el puerto 80 del ESP32 simulado
+[[net.forward]]
+from = "localhost:9080"
+to = "target:80"
